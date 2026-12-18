@@ -1,0 +1,36 @@
+{
+  "name": "Duniya Daily",
+  "tagline": "World news, updated around the clock",
+  "url": "https://example.com",
+  "email": "contact@example.com",
+  "address": "Your City, Your Country",
+  "language": "en",
+  "retentionDays": 10,
+  "maxStored": 2500,
+  "homeCount": 36,
+  "categoryPageCount": 150,
+  "snippetLength": 320,
+  "indexArticlePages": false,
+  "social": { "twitter": "", "facebook": "" },
+  "authors": [
+    {
+      "id": "editorial-desk",
+      "name": "Editorial Desk",
+      "bio": "The Editorial Desk selects, organises and explains the day's most important stories, and writes original explainers and guides. Replace this text with a real person's name, photo and background - Google rewards visible, real authorship."
+    }
+  ],
+  "categories": [
+    { "key": "world", "name": "World", "color": "#2563eb", "description": "Breaking international news, conflicts, diplomacy and global affairs." },
+    { "key": "pakistan", "name": "Pakistan", "color": "#15803d", "description": "Latest news from Pakistan: politics, economy, society and more." },
+    { "key": "politics", "name": "Politics", "color": "#7c3aed", "description": "Politics, elections, governments and policy from around the world." },
+    { "key": "technology", "name": "Technology & IT", "color": "#0891b2", "description": "Technology, IT, AI, gadgets, software, startups and cyber security." },
+    { "key": "crime", "name": "Crime", "color": "#dc2626", "description": "Crime, courts, policing, cyber crime and justice news." },
+    { "key": "business", "name": "Business", "color": "#ea580c", "description": "Markets, economy, companies, finance and trade." },
+    { "key": "sports", "name": "Sports", "color": "#16a34a", "description": "Cricket, football and all the major sports headlines." },
+    { "key": "entertainment", "name": "Entertainment", "color": "#db2777", "description": "Movies, music, celebrities, culture and the arts." },
+    { "key": "health", "name": "Health", "color": "#0d9488", "description": "Health, medicine, wellbeing and public health news." },
+    { "key": "science", "name": "Science", "color": "#4f46e5", "description": "Science, space, climate and environment." },
+    { "key": "urdu", "name": "اردو", "color": "#b45309", "rtl": true, "description": "اردو میں تازہ ترین خبریں" }
+  ],
+  "crimeKeywords": "murder|murdered|homicide|arrested|arrest|robbery|robbed|theft|burglar\\w*|fraud|kidnap\\w*|abduct\\w*|shooting|shot dead|stabb\\w*|trafficking|smuggl\\w*|assault|rape|convicted|sentenced|jailed|suspect|ransomware|cyber ?attack|scam\\w*|gunman|manslaughter|extortion|money laundering"
+}

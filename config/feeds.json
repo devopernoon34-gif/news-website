@@ -1,0 +1,49 @@
+[
+  { "category": "world", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+  { "category": "world", "source": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+  { "category": "world", "source": "The Guardian", "url": "https://www.theguardian.com/world/rss" },
+  { "category": "world", "source": "NY Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+  { "category": "world", "source": "DW", "url": "https://rss.dw.com/rdf/rss-en-world" },
+
+  { "category": "pakistan", "source": "Dawn", "url": "https://www.dawn.com/feeds/home" },
+  { "category": "pakistan", "source": "Express Tribune", "url": "https://tribune.com.pk/feed/home" },
+  { "category": "pakistan", "source": "The News", "url": "https://www.thenews.com.pk/rss/1/1" },
+  { "category": "pakistan", "source": "Geo News", "url": "https://www.geo.tv/rss/1/1" },
+
+  { "category": "politics", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/politics/rss.xml" },
+  { "category": "politics", "source": "The Guardian", "url": "https://www.theguardian.com/politics/rss" },
+  { "category": "politics", "source": "NY Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml" },
+
+  { "category": "technology", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml" },
+  { "category": "technology", "source": "The Verge", "url": "https://www.theverge.com/rss/index.xml" },
+  { "category": "technology", "source": "TechCrunch", "url": "https://techcrunch.com/feed/" },
+  { "category": "technology", "source": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" },
+  { "category": "technology", "source": "Wired", "url": "https://www.wired.com/feed/rss" },
+  { "category": "technology", "source": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews" },
+
+  { "category": "crime", "source": "The Guardian", "url": "https://www.theguardian.com/uk/ukcrime/rss" },
+  { "category": "crime", "source": "The Guardian", "url": "https://www.theguardian.com/law/rss" },
+  { "category": "crime", "source": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/" },
+
+  { "category": "business", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+  { "category": "business", "source": "The Guardian", "url": "https://www.theguardian.com/uk/business/rss" },
+  { "category": "business", "source": "NY Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml" },
+
+  { "category": "sports", "source": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" },
+  { "category": "sports", "source": "ESPNcricinfo", "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml" },
+  { "category": "sports", "source": "The Guardian", "url": "https://www.theguardian.com/sport/rss" },
+
+  { "category": "entertainment", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml" },
+  { "category": "entertainment", "source": "The Guardian", "url": "https://www.theguardian.com/culture/rss" },
+  { "category": "entertainment", "source": "Variety", "url": "https://variety.com/feed/" },
+
+  { "category": "health", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/health/rss.xml" },
+  { "category": "health", "source": "The Guardian", "url": "https://www.theguardian.com/society/health/rss" },
+  { "category": "health", "source": "NY Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml" },
+
+  { "category": "science", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
+  { "category": "science", "source": "NASA", "url": "https://www.nasa.gov/feed/" },
+  { "category": "science", "source": "NY Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml" },
+
+  { "category": "urdu", "source": "BBC Urdu", "url": "https://feeds.bbci.co.uk/urdu/rss.xml", "lang": "ur" }
+]

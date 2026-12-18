@@ -1,0 +1,18 @@
+{
+  "name": "auto-news-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fully automatic multi-category news website (RSS aggregation + static site generator)",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "update": "node scripts/fetch.mjs && node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/fetch.mjs && node scripts/build.mjs && node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  }
+}

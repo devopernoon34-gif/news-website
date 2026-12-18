@@ -1,0 +1,23 @@
+{
+  "_help": "mode: none | adsense | adsterra | both. Start with 'none' (or 'adsense' after you get your publisher ID) while applying to AdSense. Switch to 'adsterra' if AdSense rejects you. See README.md section 'Ads'.",
+  "mode": "none",
+
+  "adsense": {
+    "publisherId": "ca-pub-XXXXXXXXXXXXXXXX",
+    "slots": { "header": "", "inContent": "", "sidebar": "", "footer": "" },
+    "pageTypes": ["original", "home", "category"],
+    "_note": "AdSense units are shown ONLY on page types listed here. Never put AdSense on pages that only contain auto-collected RSS snippets ('article' type) - Google calls that scraped / low value content."
+  },
+
+  "adsterra": {
+    "_note": "Paste the code Adsterra gives you. 'slots' are Banner / Native Banner / Direct-link snippets. 'headScripts' are Social Bar / Popunder script URLs (src only).",
+    "slots": { "header": "", "inFeed": "", "inContent": "", "sidebar": "", "footer": "" },
+    "headScripts": [],
+    "pageTypes": ["home", "category", "article", "search", "original"],
+    "scriptPageTypes": ["home", "category", "article"]
+  },
+
+  "adsTxtExtra": [
+    "# Paste extra lines here, e.g. the line Adsterra gives you for ads.txt"
+  ]
+}

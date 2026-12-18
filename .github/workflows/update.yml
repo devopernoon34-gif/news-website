@@ -1,0 +1,71 @@
+name: Update news and deploy
+
+# Every 30 minutes: fetch news -> build site -> deploy.
+# Deploy target is chosen with a repository VARIABLE named DEPLOY_TARGET:
+#   (not set)  -> GitHub Pages
+#   hostinger  -> upload by FTP to Hostinger (needs the 4 FTP secrets, see README)
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run fetch
+      - run: npm run build
+      - name: Save fetched news
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/articles.json
+          git diff --staged --quiet || (git commit -m "chore: update news" && git push)
+
+      # ---- Option 1: GitHub Pages ----
+      - uses: actions/configure-pages@v5
+        if: ${{ vars.DEPLOY_TARGET != 'hostinger' }}
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ vars.DEPLOY_TARGET != 'hostinger' }}
+        with:
+          path: dist
+
+      # ---- Option 2: Hostinger (FTP) ----
+      - name: Upload to Hostinger
+        if: ${{ vars.DEPLOY_TARGET == 'hostinger' }}
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ secrets.FTP_DIR }}
+          local-dir: ./dist/
+
+  deploy-pages:
+    needs: build
+    if: ${{ vars.DEPLOY_TARGET != 'hostinger' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
